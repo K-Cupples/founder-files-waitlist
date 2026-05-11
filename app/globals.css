@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf7f2;
+  --ink: #1a1a1a;
+  --accent: #c0532a;
+  --rule: rgba(26, 26, 26, 0.12);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-accent: var(--accent);
+  --color-rule: var(--rule);
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  background-image:
+    radial-gradient(rgba(26, 26, 26, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(26, 26, 26, 0.025) 1px, transparent 1px);
+  background-size:
+    3px 3px,
+    7px 7px;
+  background-position:
+    0 0,
+    1px 1px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
