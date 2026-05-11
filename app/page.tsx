@@ -22,12 +22,18 @@ export default function Home() {
 
             <div
               id="newsletter-embed"
-              className="bg-white/60 border border-[var(--rule)] rounded-md p-6 sm:p-8 mb-4"
+              className="bg-white/60 border border-[var(--rule)] rounded-md p-4 sm:p-6 mb-4"
             >
-              <p className="font-sans text-sm text-[var(--ink)]/60">
-                {/* Replace this block with the Kit/ConvertKit embed when ready */}
-                Newsletter signup form goes here.
-              </p>
+              <iframe
+                data-tally-src="https://tally.so/embed/MevMaE?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                loading="lazy"
+                width="100%"
+                height={211}
+                frameBorder={0}
+                marginHeight={0}
+                marginWidth={0}
+                title="Waitlist email"
+              />
             </div>
             <p className="font-sans text-xs text-[var(--ink)]/55">
               Free. One issue per week. Unsubscribe anytime.

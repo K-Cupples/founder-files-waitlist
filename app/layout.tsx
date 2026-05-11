@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -32,6 +33,10 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-[#FAF7F2] text-[#1A1A1A] font-sans">
         {children}
+        <Script
+          src="https://tally.so/widgets/embed.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
